@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pazhamozhi — Tamil and English proverbs with meanings and story matching.">
+  <title>பழமொழி | Pazhamozhi</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">ப</span><span>பழமொழி<small>PAZHAMOZHI</small></span></a>
+    <nav><a href="#library">Proverbs</a><a href="#matcher">Story matcher</a><a href="#about">About</a></nav>
+    <button id="languageToggle" class="language-btn" type="button">தமிழ்</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">WISDOM PASSED THROUGH GENERATIONS</p>
+        <h1>Words of wisdom,<br><em>rooted in Tamil heritage.</em></h1>
+        <p class="hero-text">Discover meaningful Tamil proverbs, explore their English meanings, and find the right wisdom for your life stories.</p>
+        <a class="primary-btn" href="#matcher">Find a proverb <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="Palm leaf manuscript inspired decoration">
+        <div class="sun"></div><div class="palm-card"><span>அறம்</span><small>பொருள் · இன்பம்</small><i>❧</i></div>
+        <div class="art-caption">தமிழ் மரபு · வாழ்வியல் ஞானம்</div>
+      </div>
+    </section>
+
+    <section id="matcher" class="section matcher-section">
+      <div class="section-heading"><p class="eyebrow">WISDOM FOR YOUR STORY</p><h2>Find a proverb for your situation</h2><p>Describe a short story or situation. Pazhamozhi will suggest a related proverb.</p></div>
+      <div class="matcher-card">
+        <label for="storyInput">Your story / உங்கள் கதை</label>
+        <textarea id="storyInput" rows="4" placeholder="Example: I worked hard for a long time and finally achieved my goal..."></textarea>
+        <div class="matcher-actions"><span id="matcherHint">Try words like hard work, patience, friendship, or knowledge.</span><button id="matchButton" class="primary-btn" type="button">Find wisdom ↗</button></div>
+        <div id="matchResult" class="match-result" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="library" class="section">
+      <div class="section-heading row-heading"><div><p class="eyebrow">THE PROVERB LIBRARY</p><h2>Timeless sayings</h2></div><input id="searchInput" class="search" type="search" placeholder="Search proverbs..."></div>
+      <div id="proverbGrid" class="proverb-grid"></div>
+    </section>
+
+    <section id="about" class="about">
+      <p class="eyebrow">ABOUT PAZHAMOZHI</p><h2>Ancient wisdom for modern life.</h2>
+      <p>Pazhamozhi brings Tamil and English proverb learning together in one simple place. This starter version includes a small sample collection and rule-based story matching. More proverbs and an AI-powered matching service can be added next.</p>
+    </section>
+  </main>
+  <footer><span>பழமொழி · PAZHAMOZHI</span><span>தமிழ் ஞானம் என்றும் வாழ்க</span></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
